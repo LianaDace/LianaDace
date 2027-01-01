@@ -21,8 +21,7 @@
 <hr>
 <h3>My latest projects</h3>
 <ul>
-<li><a href="https://github.com/LianaDace/news-page">News feed</a></li>
-  <li><a href="https://github.com/LianaDace/crypto-currencies">Crypto currencies table</a></li>
+  <li><a href="https://github.com/LianaDace/silly-run">Silly Run</a></li>
 </ul>
 <hr>
 <br>
